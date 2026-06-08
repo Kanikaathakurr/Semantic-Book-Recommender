@@ -1,3 +1,4 @@
+
 # 📚 Semantic Book Recommender
 
 An AI-powered book recommendation system that combines **semantic search**, **LLM-based text classification**, and **emotion analysis** to deliver personalized book recommendations based on a user's natural language description.
@@ -214,3 +215,19 @@ Output:
 Kanika Thakur
 
 Built as an end-to-end NLP application demonstrating semantic retrieval, Transformer-based classification, vector databases, and interactive AI product development.
+
+---
+title: Semantic Book Recommender
+emoji: 🔥
+colorFrom: red
+colorTo: red
+sdk: gradio
+sdk_version: 6.17.3
+python_version: '3.13'
+app_file: app.py
+pinned: false
+license: mit
+---
+
+Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference
+
