@@ -241,4 +241,9 @@ license: mit
 ---
 
 Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference
+## 🌐 Live Demo
+
+Try the deployed application on Hugging Face Spaces:
+
+👉 **https://huggingface.co/spaces/kanikadumach/semantic-book-recommender**
 
