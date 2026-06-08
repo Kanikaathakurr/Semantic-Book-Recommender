@@ -1,4 +1,15 @@
-
+---
+title: Semantic Book Recommender
+emoji: 🔥
+colorFrom: red
+colorTo: red
+sdk: gradio
+sdk_version: "6.17.3"
+python_version: "3.13"
+app_file: app.py
+pinned: false
+license: mit
+---
 # 📚 Semantic Book Recommender
 
 An AI-powered book recommendation system that combines **semantic search**, **LLM-based text classification**, and **emotion analysis** to deliver personalized book recommendations based on a user's natural language description.
